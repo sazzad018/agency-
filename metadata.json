@@ -1,0 +1,8 @@
+{
+  "name": "Agency OS Dashboard",
+  "description": "A comprehensive dashboard for a solo digital marketing agent to manage clients, projects, tasks, and generate AI-powered voice note summaries.",
+  "requestFramePermissions": [
+    "microphone",
+    "display-capture"
+  ]
+}
